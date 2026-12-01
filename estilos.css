@@ -1,0 +1,302 @@
+.im-fell-english-regular {
+    font-family: "IM Fell English", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.im-fell-english-regular-italic {
+    font-family: "IM Fell English", serif;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.libre-caslon-display-regular {
+    font-family: "Libre Caslon Display", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "IM Fell English", serif;
+    font-weight: 400;
+    margin: 0 0 2rem;
+}
+
+h1 {
+    margin-bottom: 3rem;
+}
+
+p {
+    font-family: "Libre Caslon Display", serif;
+    font-weight: 800;
+}
+
+body.light,
+body.dark {
+    --primary: #6e2f2a;
+    --on-primary: #efe0bd;
+
+    --background: #dcc693;
+    --on-background: #2a1c10;
+
+    --surface: #efe0bd;
+    --on-surface: #2a1c10;
+
+    --secondary-container: #e6d3a6;
+    --on-secondary-container: #2a1c10;
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+body {
+    padding: 1.5rem 2rem;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.pagina {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2.5rem 2rem;
+    text-align: center;
+    border: 5px double #6e2f2a;
+}
+
+.pagina hr {
+    height: 2px;
+    background-color: #6e2f2a;
+    border-color: #6e2f2a;
+}
+
+.pagina nav {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.pagina section {
+    margin-top: 5rem;
+}
+
+.pagina p {
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.pagina article {
+    padding: 1.5rem 1.2rem;
+}
+
+.sobre-la-novela .texto {
+    max-width: 65ch;
+    margin-inline: auto;
+    text-align: center;
+}
+
+.imagen {
+    margin: 1rem 0 0;
+}
+
+.imagen img {
+    max-width: 100%;
+    height: auto;
+}
+
+.grid {
+    gap: 1.5rem;
+}
+
+.aventura button.responsive,
+.juego button.responsive {
+    box-sizing: border-box;
+    inline-size: auto;
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.img-produccion,
+.img-juego {
+    display: block;
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    margin: 1.5rem auto 0.8rem;
+    border: 2px solid #6e2f2a;
+}
+
+.integrantes {
+    list-style: none;
+    padding: 0;
+}
+
+.integrantes li {
+    margin-bottom: 1.5rem;
+}
+
+/* Footer centrado */
+.pagina footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 4rem;
+    padding: 0;
+}
+
+.pagina footer p {
+    margin: 0;
+    width: 100%;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 0.75rem;
+    }
+
+    .pagina {
+        padding: 1.5rem 1rem;
+        border-width: 4px;
+    }
+
+    .pagina section {
+        margin-top: 3rem;
+    }
+
+    h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+        margin-bottom: 2rem;
+    }
+
+    h2 {
+        font-size: 1.6rem;
+        margin-bottom: 1.25rem;
+    }
+
+    h3 {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+    }
+
+    .pagina header nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.6rem;
+        margin-top: 1.25rem;
+    }
+
+    .pagina header nav button {
+        width: 100%;
+        margin: 0;
+        padding-inline: 0.5rem;
+        font-size: 0.9rem;
+    }
+
+    .pagina p {
+        font-size: 1rem;
+        line-height: 1.6;
+        font-weight: 600;
+    }
+
+    .grid {
+        gap: 1rem;
+    }
+
+    .pagina article {
+        padding: 1.2rem 1rem;
+    }
+
+    .aventura button.responsive,
+    .juego button.responsive {
+        display: flex;
+        inline-size: 100%;
+        max-inline-size: 100%;
+        width: 100%;
+        margin: 0;
+    }
+
+    .img-produccion,
+    .img-juego {
+        max-height: 250px;
+        margin: 1rem auto 0.6rem;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 0.5rem;
+    }
+
+    .pagina {
+        padding: 1.25rem 0.75rem;
+        border-width: 3px;
+    }
+
+    .pagina section {
+        margin-top: 2.5rem;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+        margin-bottom: 1.5rem;
+    }
+
+    h2 {
+        font-size: 1.4rem;
+    }
+
+    h3 {
+        font-size: 1.15rem;
+    }
+
+    .pagina p {
+        font-size: 0.95rem;
+        line-height: 1.55;
+        text-align: left;
+        hyphens: auto;
+    }
+
+    .sobre-la-novela .texto {
+        text-align: left;
+    }
+
+    .pagina header nav {
+        grid-template-columns: 1fr;
+    }
+
+    dialog.modal {
+        inline-size: 95vw;
+        max-inline-size: 95vw;
+        max-block-size: 90vh;
+        padding: 1rem;
+        overflow-y: auto;
+    }
+
+    .img-produccion,
+    .img-juego {
+        max-height: 180px;
+    }
+
+    .integrantes li {
+        margin-bottom: 1rem;
+    }
+
+    .pagina footer {
+        margin-top: 2.5rem;
+    }
+
+    .pagina footer p {
+        text-align: center;
+    }
+}
