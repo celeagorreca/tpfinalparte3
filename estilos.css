@@ -46,6 +46,30 @@ body.dark {
 
     --secondary-container: #e6d3a6;
     --on-secondary-container: #2a1c10;
+
+    --surface-container-lowest: #f5ead0;
+    --surface-container-low: #efe0bd;
+    --surface-container: #efe0bd;
+    --surface-container-high: #efe0bd;
+    --surface-container-highest: #e6d3a6;
+    --surface-variant: #e6d3a6;
+    --on-surface-variant: #2a1c10;
+    --outline: #6e2f2a;
+    --outline-variant: #c0a570;
+}
+
+dialog.modal {
+    background-color: #efe0bd;
+    color: #2a1c10;
+    border: 3px double #6e2f2a;
+}
+
+dialog.modal h3 {
+    margin-bottom: 1rem;
+}
+
+dialog.modal p {
+    text-align: left;
 }
 
 html,
@@ -63,7 +87,7 @@ img {
 }
 
 .pagina {
-    max-width: 900px;
+    max-width: 850px;
     margin: 0 auto;
     padding: 2.5rem 2rem;
     text-align: center;
@@ -143,7 +167,6 @@ img {
     margin-bottom: 1.5rem;
 }
 
-/* Footer centrado */
 .pagina footer {
     display: flex;
     justify-content: center;
